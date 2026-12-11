@@ -6,7 +6,7 @@ A collection of hands-on labs completed for the **AWS Cloud Technical Essentials
 
 | # | Lab | Focus Area | Status |
 |---|---|---|---|
-| 1 | [Creating a VPC and Launching a Web Application in an Amazon EC2 Instance](./vpc-ec2-web-app-lab.md) | VPC, EC2, Security Groups, IAM | ✅ Completed Jan 2026 |
+| 1 | [Creating a VPC and Launching a Web Application in an Amazon EC2 Instance](https://github.com/carlsoncloudeng-coder/Employee-Directory-App/blob/main/Creating%20a%20VPC%20and%20Launching%20a%20Web%20Application%20in%20%202e79c60b49f38063ad5dee1ba7e739dd.md)| VPC, EC2, Security Groups, IAM | ✅ Completed Jan 2026 |
 
 ## 🔍 What's Inside Each Lab
 
