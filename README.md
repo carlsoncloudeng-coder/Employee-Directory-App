@@ -23,7 +23,7 @@ Hands-on lab from the **AWS Cloud Technical Essentials (Coursera)** course — b
 
 ## 🏗️ Architecture Overview
 
-![VPC Architecture Diagram](docs/images/vpc-architecture-diagram.png)
+![VPC Architecture Diagram](https://github.com/carlsoncloudeng-coder/Employee-Directory-App/blob/main/vpc-architecture-diagram.png)
 
 The lab environment included a multi-AZ architecture with:
 
