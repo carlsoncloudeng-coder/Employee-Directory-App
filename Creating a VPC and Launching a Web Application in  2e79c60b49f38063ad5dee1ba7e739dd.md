@@ -58,7 +58,7 @@ The lab environment included a multi-AZ architecture with:
 
 ### Deployed Application
 
-![employee-directory-app.png](Creating%20a%20VPC%20and%20Launching%20a%20Web%20Application%20in%20/employee-directory-app.png)
+![employee-directory-app.png]((https://github.com/carlsoncloudeng-coder/Employee-Directory-App/blob/main/employee-directory-app.png)
 
 Successfully deployed Employee Directory web application, though it showed expected errors for missing DynamoDB table and S3 bucket (intentional for this introductory lab focusing on networking and compute basics).
 
