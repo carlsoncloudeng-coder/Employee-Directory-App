@@ -1,4 +1,4 @@
-# AWS Cloud Technical Essentials — Labs Portfolio
+# AWS Cloud Technical Essentials — Labs Overview
 
 A collection of hands-on labs completed for the **AWS Cloud Technical Essentials** course on Coursera. Each lab documents the architecture built, security and governance insights, and lessons learned — going beyond deployment steps to connect technical decisions to compliance frameworks like SOC 2 and ISO 27001.
 
