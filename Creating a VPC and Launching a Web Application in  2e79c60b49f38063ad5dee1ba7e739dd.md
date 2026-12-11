@@ -30,7 +30,7 @@ Tag: Project
 
 ### Architecture Overview
 
-![vpc-architecture-diagram.png](Creating%20a%20VPC%20and%20Launching%20a%20Web%20Application%20in%20/vpc-architecture-diagram.png)
+![vpc-architecture-diagram.png](Creating%20a%20VPC%20and%20Launching%20a%20Web%20Application%20in%20/vpc-architecture-diagram.png)](https://github.com/carlsoncloudeng-coder/Employee-Directory-App/blob/main/vpc-architecture-diagram.png)
 
 The lab environment included a multi-AZ architecture with:
 
