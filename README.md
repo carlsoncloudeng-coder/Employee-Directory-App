@@ -5,7 +5,6 @@ Hands-on lab from the **AWS Cloud Technical Essentials (Coursera)** course — b
 ## 📋 Lab Information
 
 | | |
-|---|---|
 | **Course** | AWS Cloud Technical Essentials (Coursera) |
 | **Lab Title** | Creating a VPC and Launching a Web Application in an Amazon EC2 Instance |
 | **Date Completed** | January 14, 2026 |
