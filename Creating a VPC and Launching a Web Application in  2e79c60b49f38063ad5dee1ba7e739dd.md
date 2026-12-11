@@ -142,5 +142,5 @@ The lab didn't include logging and monitoring, which makes sense for a deploymen
 
 - [AWS VPC Documentation](https://docs.aws.amazon.com/vpc/)
 - [AWS Security Best Practices](https://aws.amazon.com/architecture/security-identity-compliance/)
-- SOC 2 Trust Services Criteria
-- ISO/IEC 27001:2022 Standard
+- [SOC 2 Trust Services Criteria](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2)
+- [ISO/IEC 27001:2022 Standard](https://www.iso.org/standard/27001)
